@@ -1,0 +1,82 @@
+[
+  {
+    "question": "How do I reset my password?",
+    "ground_truth": "Go to Settings, select Security, then click Reset Password. You will receive an email with a reset link within 5 minutes."
+  },
+  {
+    "question": "What payment methods do you accept?",
+    "ground_truth": "We accept Visa, Mastercard, American Express, and PayPal. Bank transfers are available for annual enterprise plans."
+  },
+  {
+    "question": "How do I export my data?",
+    "ground_truth": "Navigate to Settings > Data > Export. Choose your date range and format (CSV or JSON), then click Export. You will receive a download link by email."
+  },
+  {
+    "question": "Can I invite team members to my workspace?",
+    "ground_truth": "Yes. Go to Settings > Team > Invite Members. Enter their email addresses and choose a role (Admin, Editor, or Viewer). They will receive an invitation email."
+  },
+  {
+    "question": "What is the maximum file size for uploads?",
+    "ground_truth": "The maximum file size is 100 MB per file on the Pro plan and 500 MB on the Enterprise plan. Free plan users are limited to 10 MB."
+  },
+  {
+    "question": "How do I cancel my subscription?",
+    "ground_truth": "Go to Settings > Billing > Cancel Subscription. Your access continues until the end of the current billing period. Data is retained for 30 days after cancellation."
+  },
+  {
+    "question": "Is there a free trial available?",
+    "ground_truth": "Yes, a 14-day free trial is available on the Pro plan. No credit card is required. After the trial, your account reverts to the Free tier unless you upgrade."
+  },
+  {
+    "question": "How do I connect a third-party integration?",
+    "ground_truth": "Go to Settings > Integrations, find the service you want to connect, and click Connect. You will be redirected to authenticate with that service. OAuth 2.0 is used for all integrations."
+  },
+  {
+    "question": "What is the uptime SLA for the Enterprise plan?",
+    "ground_truth": "The Enterprise plan includes a 99.9% uptime SLA with dedicated support and a 4-hour response time for critical issues."
+  },
+  {
+    "question": "How do I enable two-factor authentication?",
+    "ground_truth": "Go to Settings > Security > Two-Factor Authentication. Choose either an authenticator app (TOTP) or SMS. Scan the QR code with your authenticator app and enter the 6-digit code to confirm."
+  },
+  {
+    "question": "Can I use the API on the free plan?",
+    "ground_truth": "API access is available on the Pro and Enterprise plans only. Free plan users must upgrade to access the API. The Pro plan includes 10,000 API calls per month."
+  },
+  {
+    "question": "How do I change my billing email?",
+    "ground_truth": "Go to Settings > Billing > Billing Details and update the billing email address. Changes take effect on the next invoice."
+  },
+  {
+    "question": "What happens to my data if I downgrade my plan?",
+    "ground_truth": "Your data is retained when you downgrade. However, features not available on the lower plan will be disabled. If storage exceeds the new plan limit, you will need to delete files before the change takes effect."
+  },
+  {
+    "question": "Is there a mobile app available?",
+    "ground_truth": "Yes, iOS and Android apps are available. Download from the App Store or Google Play. The mobile app supports all core features except advanced admin settings."
+  },
+  {
+    "question": "How do I set up SSO for my organisation?",
+    "ground_truth": "SSO is available on the Enterprise plan. Go to Settings > Security > Single Sign-On. Supported protocols are SAML 2.0 and OIDC. Contact your account manager to enable SSO for your domain."
+  },
+  {
+    "question": "How long are audit logs retained?",
+    "ground_truth": "Audit logs are retained for 90 days on the Pro plan and 12 months on the Enterprise plan. Logs can be exported at any time from Settings > Security > Audit Logs."
+  },
+  {
+    "question": "Can I restore deleted files?",
+    "ground_truth": "Deleted files are moved to the Trash and can be restored within 30 days. After 30 days, files are permanently deleted and cannot be recovered."
+  },
+  {
+    "question": "What regions is your service hosted in?",
+    "ground_truth": "The service is hosted in Azure regions: East US, West Europe, and Southeast Asia. Enterprise customers can request dedicated regional deployment."
+  },
+  {
+    "question": "How do I contact support?",
+    "ground_truth": "Free and Pro plan users can contact support via the in-app chat or by emailing support@example.com. Enterprise customers have access to a dedicated Slack channel and a named account manager."
+  },
+  {
+    "question": "Does the product support GDPR compliance?",
+    "ground_truth": "Yes. Data is stored in EU regions for European customers. We offer a Data Processing Agreement (DPA) for all paid plans. Personal data can be deleted on request within 30 days under the right to erasure."
+  }
+]

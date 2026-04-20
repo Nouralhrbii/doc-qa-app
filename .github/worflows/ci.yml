@@ -1,0 +1,53 @@
+name: CI
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    name: Test (Python ${{ matrix.python-version }})
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12"]
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run unit tests (no Azure credentials needed)
+        run: pytest -m "not integration" -v --tb=short
+        # conftest.py stubs all Azure env vars — no secrets required in CI
+
+      - name: Check types
+        run: |
+          pip install mypy
+          mypy src/ api/ config/ --ignore-missing-imports --no-error-summary
+        continue-on-error: true   # advisory only — don't block PRs on type errors yet
+
+  lint:
+    name: Lint
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install ruff
+      - run: ruff check src/ api/ config/ tests/ scripts/
+      - run: ruff format --check src/ api/ config/ tests/ scripts/
