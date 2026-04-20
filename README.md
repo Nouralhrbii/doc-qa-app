@@ -158,18 +158,3 @@ az webapp up \
 # Assign managed identity so the app authenticates without keys
 az webapp identity assign --name doc-qa-app --resource-group rg-doc-qa
 ```
-
----
-
-## AI-103 exam topics covered
-
-- Microsoft Foundry project lifecycle
-- Azure OpenAI model deployment and API usage
-- RAG pattern (retrieval-augmented generation)
-- Azure AI Search — vector fields, HNSW index, hybrid search, RRF
-- Chunking strategies and their trade-offs
-- Managed identity authentication (no hardcoded credentials)
-- Azure AI Content Safety — four harm categories, severity thresholds
-- Azure AI Evaluation — groundedness, relevance, coherence
-- Responsible AI principles in production
-- Deployment to Azure App Service
