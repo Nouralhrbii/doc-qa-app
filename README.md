@@ -1,5 +1,4 @@
 # Document Q&A App
-### Phase 1 portfolio project — Microsoft Certified: Azure AI App and Agent Developer Associate (AI-103)
 
 A production-ready REST API that answers natural language questions over your documents using **Azure AI Search** (hybrid vector + keyword retrieval) and **Azure OpenAI GPT-4o** with full source citations, content safety filtering, and a groundedness evaluation pipeline.
 
@@ -100,7 +99,7 @@ doc-qa-app/
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/<you>/doc-qa-app.git
+git clone https://github.com/Nouralhrbii/doc-qa-app.git
 cd doc-qa-app
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
