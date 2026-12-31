@@ -14,7 +14,10 @@ jobs:
     strategy:
       matrix:
         python-version: ["3.11", "3.12"]
-
+    env:
+      AZURE_OPENAI_ENDPOINT: https://test.openai.azure.com/
+      AZURE_SEARCH_ENDPOINT: https://test.search.windows.net
+      AZURE_CONTENT_SAFETY_ENDPOINT: https://test.cognitiveservices.azure.com/
     steps:
       - name: Checkout
         uses: actions/checkout@v4
