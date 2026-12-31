@@ -1,5 +1,7 @@
 # Document Q&A App
 
+[![CI](https://github.com/Nouralhrbii/doc-qa-app/actions/workflows/ci.yml/badge.svg)](https://github.com/Nouralhrbii/doc-qa-app/actions/workflows/ci.yml)
+
 A production-ready REST API that answers natural language questions over your documents using **Azure AI Search** (hybrid vector + keyword retrieval) and **Azure OpenAI GPT-4o** with full source citations, content safety filtering, and a groundedness evaluation pipeline.
 
 ---
